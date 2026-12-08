@@ -1,1 +1,20 @@
+import numpy as np
+import pandas as pd
+from sklearn.model_selection import train_test_split
 
+# Veriyi oku ve temizle (Miraç ile birebir aynı kurallar)
+df = pd.read_csv("star_classification.csv")
+df.columns = df.columns.str.strip().str.lower()
+df = df.rename(columns={"class": "obj_class"})
+df = df.replace(-9999, np.nan).dropna(subset=["u", "g", "r", "i", "z"])
+df = df.drop_duplicates(subset=["spec_obj_id"]).reset_index(drop=True)
+
+features = ["alpha", "delta", "u", "g", "r", "i", "z", "redshift"]
+X = df[features]
+y = df["obj_class"]
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.20, random_state=42, stratify=y
+)
+
+print("BASARILI! Egitim:", X_train.shape, "Test:", X_test.shape)
