@@ -1,0 +1,19 @@
+Variable,Description,Type,Unit / Categories,% Missing (incl. -9999),Role
+obj_ID,Truncated/rounded SDSS photometric object identifier,Text / ID,19-20 digit ID,0.0000% (0),identifier (excluded; rounded float collisions)
+alpha,Right Ascension angle (J2000 equatorial coordinate),Numeric (continuous),"degrees [0, 360]",0.0000% (0),feature
+delta,Declination angle (J2000 equatorial coordinate),Numeric (continuous),"degrees [-90, 90]",0.0000% (0),feature
+u,Ultraviolet filter apparent magnitude (PSF),Numeric (continuous),mag [AB system],0.0010% (1),feature
+g,Green filter apparent magnitude (PSF),Numeric (continuous),mag [AB system],0.0010% (1),feature
+r,Red filter apparent magnitude (PSF),Numeric (continuous),mag [AB system],0.0000% (0),feature
+i,Near-infrared filter apparent magnitude (PSF),Numeric (continuous),mag [AB system],0.0000% (0),feature
+z,Infrared filter apparent magnitude (PSF),Numeric (continuous),mag [AB system],0.0010% (1),feature
+run_ID,SDSS imaging scan run identifier,Numeric (integer ID),integer code,0.0000% (0),excluded (survey-selection leakage)
+rerun_ID,Data processing pipeline rerun identifier,Numeric (constant),301 (constant),0.0000% (0),excluded (zero variance)
+cam_col,Camera column index within SDSS imaging run,Categorical (nominal),"{1, 2, 3, 4, 5, 6}",0.0000% (0),excluded (survey-selection leakage)
+field_ID,Field number within a scan run,Numeric (integer ID),integer code,0.0000% (0),excluded (survey-selection leakage)
+spec_obj_ID,Unique spectroscopic observation identifier,Text / ID,19-20 digit ID,0.0000% (0),"identifier (dedup key only, then excluded)"
+class,Spectroscopically confirmed object class (renamed obj_class),Categorical (nominal),"{GALAXY, QSO, STAR}",0.0000% (0),target
+redshift,Spectroscopic redshift measuring recessional velocity,Numeric (continuous),dimensionless (z),0.0000% (0),feature (excluded in ablation)
+plate,Spectroscopic plate ID used during observation,Numeric (integer ID),integer code,0.0000% (0),excluded (survey-selection leakage)
+MJD,Modified Julian Date of spectroscopic observation,Date / Numeric,days (MJD),0.0000% (0),excluded (survey-selection leakage)
+fiber_ID,Optical fiber ID pointing at the object on plate,Numeric (integer ID),integer code,0.0000% (0),excluded (survey-selection leakage)
