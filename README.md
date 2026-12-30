@@ -3,6 +3,8 @@
 **Team Name:** Interstellar  
 **Members:** Miraç Aydın (24040102028), Sevdenur Özdemir (23040102035)  
 **Route:** Multi-class Classification (`GALAXY`, `QSO`, `STAR`)
+**Youtube Link:** https://youtu.be/icFA1aJGI6c
+
 
 ## Research Question
 Can we accurately classify celestial objects observed by the Sloan Digital Sky Survey (SDSS17) into galaxies (`GALAXY`), stars (`STAR`), or quasars (`QSO`) based on their five-band photometric magnitudes (`u, g, r, i, z`), sky coordinates (`alpha, delta`), derived color indices (`u-g, g-r, r-i, i-z`), and spectroscopic `redshift`?
